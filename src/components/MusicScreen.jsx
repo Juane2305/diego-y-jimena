@@ -44,7 +44,7 @@ export default function MusicScreen({ templateId, cancion }) {
             </h2>
             <div className="flex flex-col gap-4">
               <button
-                className="bg-orange-600 text-white py-2 rounded hover:bg-orange-700 transition"
+                className="bg-[#a4bba4] text-white py-2 rounded hover:bg-[#a4bba4] transition"
                 onClick={() => handleChoice("withMusic")}
               >
                 Con música

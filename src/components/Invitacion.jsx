@@ -10,21 +10,23 @@ import TextoFinal from "./TextoFinal";
 import MusicScreen from "./MusicScreen";
 import { GalleryPraga } from "./GalleryPraga";
 import LugaresPraga from "./LugaresPraga";
+import hojasVerdes2 from "../assets/hojasVerdes2.svg";
+import hojasVerdesIzq from "../assets/hojasVerdesIzq.svg";
 
 const Invitacion = () => {
 
 
   const targetDate = new Date("2025-11-16T11:15:00-03:00");
 
-  const colorPrincipal =  "#fdba74"
-  const colorSecundario =  "#fdba74"
+  const colorPrincipal =  "#a4bba4"
+  const colorSecundario =  "#a4bba4"
 
   return (
     <div className="w-full relative font-modernaText overflow-hidden">
         <div className="absolute">
           <MusicScreen cancion={cancion} />
         </div>
-      <div className="relative flex flex-col items-center justify-center h-screen w-full text-center bg-fondo-praga-mobile md:bg-fondo-praga bg-cover bg-no-repeat">
+      <div className="relative flex flex-col items-center justify-start pt-28 md:pt-40 h-screen w-full text-center bg-fondo-praga-mobile md:bg-fondo-praga bg-cover bg-no-repeat">
         <div className="absolute inset-0 bg-black bg-opacity-60" />
         <img 
           src="https://res.cloudinary.com/dfschbyq2/image/upload/v1758581644/ede736f5-0069-4dd3-acb4-e21f0bd8ad9a_k3tppv.jpg" 
@@ -33,15 +35,15 @@ const Invitacion = () => {
         />
         <div
           data-aos="fade-in"
-          className="relative z-10 flex flex-col items-center text-center "
+          className="relative z-10 flex flex-col items-center text-center"
         >
-          <p className="text-sm md:text-xl uppercase tracking-widest text-white mb-5 font-montserrat">
+          <p className="text-md md:text-xl uppercase tracking-widest text-white mb-5 font-montserrat">
             ¡Nos Casamos!
           </p>
-          <h1 className="text-5xl md:text-8xl font-bold text-white mb-2 font-tangerine">
+          <h1 className="text-6xl md:text-8xl font-bold text-white mb-2 font-tangerine">
             Diego &amp; Jimena
           </h1>
-          <p className="text-base md:text-xl text-white font-montserrat">16 / 11 / 2025</p>
+          <p className="text-lg md:text-xl text-white font-montserrat">16 / 11 / 2025</p>
         </div>
       </div>
       <div>
@@ -102,7 +104,7 @@ const Invitacion = () => {
             />
           
         </section>
-          <div className="bg-orange-300 text-center text-white relative font-montserrat px-3">
+          <div className="bg-[#a4bba4] text-center text-white relative font-montserrat px-3">
             <GoogleCalendarButton
               background={{backgroundColor: colorPrincipal}}
               titleCalendar="Casamiento de Diego y Jimena"
@@ -114,7 +116,17 @@ const Invitacion = () => {
             />
           </div>
           <div className="relative">
-            <DressCode dress_code="Formal" />
+          <img
+              src={hojasVerdesIzq}
+              alt="Decoración"
+              className="absolute left-[-80px] lg:left-[-50px] top-1/2 transform -translate-y-1/2 w-40 lg:w-52 opacity-70"
+            />
+              <DressCode dress_code="Formal" />
+            <img
+              src={hojasVerdes2}
+              alt="Decoración"
+              className="absolute right-[-80px] lg:right-[-50px] top-1/2 transform -translate-y-1/2 w-40 lg:w-52 opacity-70"
+            />
           </div>
           <DatosBancarios
             texto="La casa está armada, así que no te la compliques! Lo más importante es que nos acompañes en este día tan especial para nosotros regalándonos tu presencia."
